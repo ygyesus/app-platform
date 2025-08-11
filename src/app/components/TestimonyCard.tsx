@@ -2,15 +2,7 @@ import React from 'react'
 import Image from 'next/image'
 const TestimonyCard = ({ testimony, name, title, company, image }: any) => {
     return (
-        <div className=' 
-        bg-white rounded-md
-        
-        text-[#4B5563]
-shadow-[0_2px_30px_rgb(0,0,0,0.12)]        px-10
-        py-8 h-[300px] w-[400px] flex-col
-
-
-        '>
+        <div className='bg-white rounded-md text-[#4B5563] shadow-[0_2px_30px_rgb(0,0,0,0.12)] px-10 py-8 h-[300px] w-[400px] flex-col'>
             <p className='mb-5'>{testimony}</p>
             <div className='flex items-center gap-5'>
 
